@@ -10,7 +10,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mustafaevleksiz.com-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mustafaevleksiz.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mustafaevleksiz)
-[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:admess34@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustafa@mustafaeveksiz.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=mystafe&label=Profile%20views&color=36BCF7&style=for-the-badge)](https://github.com/mystafe)
 
 </div>
@@ -156,7 +156,7 @@ By day I manage a vendor-built banking application's roadmap, deployment, perfor
 
 <a href="https://mustafaevleksiz.com">🌍 mustafaevleksiz.com</a> &nbsp;•&nbsp;
 <a href="https://linkedin.com/in/mustafaevleksiz">LinkedIn</a> &nbsp;•&nbsp;
-<a href="mailto:admess34@gmail.com">Email</a>
+<a href="mailto:mustafa@mustafaeveksiz.com">Email</a>
 
 <br /><br />
 
