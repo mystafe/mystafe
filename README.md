@@ -1,27 +1,167 @@
-### Hi there, I'm Mustafa Evleksiz
+<div align="center">
 
-> 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Mustafa%20Evleksiz&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Product%20Engineer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Mobile%20%E2%80%A2%20AI&descAlignY=58&descAlign=50" />
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<a href="https://mustafaevleksiz.com">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Product+Engineer+%40+Emirates+NBD;Building+iOS+%26+React+Native+apps;Exploring+AI+%2B+LLM+tooling;Turkish+%F0%9F%87%B9%F0%9F%87%B7+%E2%80%A2+living+in+Dubai+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
+</a>
 
-<p align="center" color="#36BCF7FF"><img src="https://readme-typing-svg.herokuapp.com?lines=I'm+a+Web+Developer;I'm+a+Full+Stack+Developer;I'm+a+Mobile+Developer"></p>
-A Turkish🇹🇷 lives in Dubai <h3 align="left">Connect with me:</h3>
+<br />
 
-[admess34@gmail.com](mailto:admess34@gmail.com/) |   <a href="https://linkedin.com/in/mustafaevleksiz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mustafa-e-728bb1a5" height="15" width="15" /></a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-mustafaevleksiz.com-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mustafaevleksiz.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mustafaevleksiz)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:admess34@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=mystafe&label=Profile%20views&color=36BCF7&style=for-the-badge)](https://github.com/mystafe)
 
-<p align="left"> <img src="httpss://komarev.com/ghpvc/?username=mystafe&label=Profile%20views&color=0e75b6&style=flat" alt="" /> </p>
-🔭 I’m currently working on *Aloha Mobile*
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mystafe&show_icons=true&locale=en&layout=compact" alt="mystafe" /></p>
+### 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mystafe&show_icons=true&locale=en" alt="mystafe" /></p>
+```typescript
+const mustafa = {
+  role: "Product Engineer @ Emirates NBD",
+  location: "Dubai, UAE 🇦🇪",
+  origin: "Türkiye 🇹🇷",
+  focus: ["Mobile Apps", "Full-Stack Web", "AI-powered Tools"],
+  currentlyExploring: ["LangGraph", "MCP Servers", "Edge Inference"],
+  philosophy: "Sistemlerin neden çalıştığını anlamak, sadece feature yazmaktan daha önemli.",
+  motto: "Gündüz kurumsal sistemler, gece AI destekli hobi uygulamaları."
+};
+```
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mystafe&" alt="mystafe" /></p>
+By day I manage a vendor-built banking application's roadmap, deployment, performance & reliability at one of the UAE's largest banks. By night I ship side projects that scratch my own itch — mostly mobile apps and AI-powered tools.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mystafe" alt="" /></a> </p>
+---
 
+### 🚀 What I'm Building
 
-[![View count](https://visitcount.itsvg.in/api?id=mystafe&color=6&icon=0&pretty=true)](https://visitcount.itsvg.in/api?id=mystafe)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📱 <a href="https://mustafaevleksiz.com">PrismaFX</a></h4>
+      <p>iOS currency tracker, live on the App Store. Real-time FX rates with a clean SwiftUI interface.</p>
+      <code>Swift</code> <code>SwiftUI</code> <code>iOS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 <a href="https://mustafaevleksiz.com">YonexiA</a></h4>
+      <p>AI workspace for site management. Live production app powering my own portfolio.</p>
+      <code>Next.js</code> <code>OpenAI</code> <code>TypeScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📚 <a href="https://mustafaevleksiz.com">SoruX</a></h4>
+      <p>Exam prep app with adaptive question flows, built with React Native.</p>
+      <code>React Native</code> <code>Expo</code> <code>Zustand</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎯 <a href="https://mustafaevleksiz.com">MotiveX</a></h4>
+      <p>Native iOS health & motivation app integrated with HealthKit.</p>
+      <code>Swift</code> <code>HealthKit</code> <code>iOS</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎲 <a href="https://mustafaevleksiz.com">MonopolX</a></h4>
+      <p>Real-time multiplayer Monopoly built on WebSockets.</p>
+      <code>Node.js</code> <code>WebSockets</code> <code>React</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📺 <a href="https://mustafaevleksiz.com">SummarIO</a></h4>
+      <p>Chrome extension that summarizes YouTube videos and articles via Gemini 2.5 Flash.</p>
+      <code>Chrome Ext</code> <code>Gemini API</code> <code>JS</code>
+    </td>
+  </tr>
+</table>
+
+> 🔭 **Şu an üzerinde çalıştığım:** TRY bazlı çok katmanlı satın alma gücü analiz uygulaması — TRY/USD/EUR/AED ve altın/gümüş takibi + TCMB & BLS enflasyon entegrasyonu. HTML/JS'ten React Native + Expo'ya geçiş aşamasında.
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+**Frontend & Mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-0066CC?style=for-the-badge&logo=swift&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Backend & Data**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+
+**Cloud & AI**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+</div>
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+<a href="https://github.com/mystafe">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mystafe&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mystafe&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7" />
+</a>
+
+<br />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=mystafe&theme=tokyonight&hide_border=true&background=0D1117&stroke=36BCF7&ring=36BCF7&fire=FF6B6B&currStreakLabel=36BCF7" />
+
+<br />
+
+<img src="https://github-profile-trophy.vercel.app/?username=mystafe&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
+
+</div>
+
+---
+
+### 🧭 Career Timeline
+
+```text
+2024 — now    │ 🏦  Product Engineer @ Emirates NBD (Dubai)
+2023          │ 🌺  Lead Developer @ Aloha Live — built 4-person in-house team
+2020 — 2023   │ 🔧  Support & Implementation Analyst @ Alterna Cx
+2019 — 2020   │ 🇩🇪  Support Engineer @ EASY SOFTWARE (Germany)
+2014 — 2019   │ 💻  Technical Support Team Lead @ HP (Istanbul)
+```
+
+---
+
+<div align="center">
+
+### 🌐 Find me online
+
+<a href="https://mustafaevleksiz.com">🌍 mustafaevleksiz.com</a> &nbsp;•&nbsp;
+<a href="https://linkedin.com/in/mustafaevleksiz">LinkedIn</a> &nbsp;•&nbsp;
+<a href="mailto:admess34@gmail.com">Email</a>
+
+<br /><br />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" />
+
+<i>"Production'da güvenilir çalışmak, sadece feature yazmaktan daha önemli."</i>
+
+</div>
