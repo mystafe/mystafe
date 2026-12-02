@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Mustafa%20Evleksiz&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Product%20Engineer%20%E2%80%A2%20iOS%20%E2%80%A2%20Applied%20AI&descAlignY=58&descAlign=50" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Mustafa%20Evleksiz&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Product%20Engineer%20%E2%80%A2%20AI%20Solutions%20Engineer%20%E2%80%A2%20iOS%20Developer&descAlignY=58&descAlign=50" />
 </p>
 
 <p align="center">
