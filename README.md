@@ -103,14 +103,14 @@ By night I build my own apps. Four of them are live on the App Store, a few more
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <b>🎲 <a href="https://github.com/mystafe/MonopolX">MonopolX</a></b><br />
+      <b>🎲 MonopolX</b><br />
       <sub>Real-time multiplayer board game on WebSockets. Started as a weekend joke.</sub><br />
-      <img src="https://img.shields.io/badge/open_source-JavaScript-F7DF1E?style=flat-square" />
+      <img src="https://img.shields.io/badge/multiplayer-WebSockets-F7DF1E?style=flat-square" />
     </td>
     <td width="33%" valign="top">
-      <b>🥙 <a href="https://github.com/mystafe/mahalkomagene">Mahal Komagene</a></b><br />
-      <sub>Website for a local çiğ köfte shop in Kayseri. Static, fast, good at local search.</sub><br />
-      <img src="https://img.shields.io/badge/open_source-Astro-FF5D01?style=flat-square" />
+      <b>📺 SummarIO</b><br />
+      <sub>Chrome extension that summarizes YouTube videos and long articles with Gemini.</sub><br />
+      <img src="https://img.shields.io/badge/Chrome-extension-4285F4?style=flat-square" />
     </td>
     <td width="33%" valign="top">
       <b>✨ …and a lot more</b><br />
