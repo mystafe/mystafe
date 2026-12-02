@@ -205,14 +205,21 @@ def main():
     cal = u["contributionsCollection"]["contributionCalendar"]
     days = [d for wk in cal["weeks"] for d in wk["contributionDays"]]
     cur, longest = streaks(days)
+    ltoken = os.environ.get("STATS_TOKEN")
+    state_path = os.path.join(OUT, "stats.json")
+    repos = u["repositories"]["totalCount"]
+    if not ltoken and os.path.exists(state_path):
+        # the default Actions token only counts public repos; keep the last full count
+        repos = max(repos, json.load(open(state_path)).get("repos", 0))
     s = dict(total=cal["totalContributions"], current=cur, longest=longest,
-             repos=u["repositories"]["totalCount"], since=u["createdAt"][:4])
+             repos=repos, since=u["createdAt"][:4])
+    with open(state_path, "w") as f:
+        json.dump(s, f)
     for mode, t in THEMES.items():
         write(f"overview-{mode}.svg", card_overview(t, s))
         write(f"contrib-{mode}.svg", card_contrib(t, cal["weeks"], cal["totalContributions"]))
         write(f"career-{mode}.svg", card_career(t))
 
-    ltoken = os.environ.get("STATS_TOKEN")
     if ltoken:  # the default Actions token only sees public repos, so keep the last langs card without one
         sizes, colors, cursor = {}, {}, None
         while True:
